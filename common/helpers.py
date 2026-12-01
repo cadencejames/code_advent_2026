@@ -41,7 +41,7 @@ def read_blocks(path: Path) -> list[list[str]]:
     """File split into blocks separated by blank lines, each a list of lines."""
     return [block.splitlines() for block in read_text(path).split("\n\n")]
 
-
+ 
 def timed(func):
     """Decorator that prints how long a function took."""
 
