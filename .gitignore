@@ -1,0 +1,4 @@
+input*.txt
+inputs/
+__pycache__/
+.venv/
